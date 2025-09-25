@@ -1,0 +1,72 @@
+[
+  {
+    "titulo": "MT-07",
+    "marca": "YAMAHA",
+    "precio": 42000000,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/5/58/Yamaha_MT-07_2025.jpg",
+    "caracteristicas": ["Motor 689cc", "ABS", "6 velocidades"]
+  },
+  {
+    "titulo": "MT-09",
+    "marca": "YAMAHA",
+    "precio": 52000000,
+    "imagen": "https://www.yamahamotorsports.com/content/dam/yamaha-motor-eu/images/motorcycles/mt-09.jpg", 
+    "caracteristicas": ["Motor 890cc", "Control de tracción", "Quickshifter"]
+  },
+  {
+    "titulo": "MT-03",
+    "marca": "YAMAHA",
+    "precio": 32000000,
+    "imagen": "https://www.yamahamotorsports.com/content/dam/yamaha-motor-eu/images/motorcycles/mt-03.jpg",
+    "caracteristicas": ["Motor 321cc", "ABS", "Luces LED"]
+  },
+  {
+    "titulo": "Panigale",
+    "marca": "DUCATI",
+    "precio": 95000000,
+    "imagen": "https://www.ducati.com/ducati2022/pulscms-moto/ducati/shared/ducati-family/899_panigale_v4_1.width-1440.jpg",
+    "caracteristicas": ["Motor 1103cc", "Modo de conducción", "Control de wheelie"]
+  },
+  {
+    "titulo": "S1000R",
+    "marca": "BMW",
+    "precio": 72000000,
+    "imagen": "https://www.bmw-motorrad.com/content/dam/bmw-motorrad/marketCOM/bikes/s1000r/new-models/2019/BMW-F-900-R-2020-Gallery-03.jpg", 
+    "caracteristicas": ["Motor 999cc", "Quickshifter", "Suspensión electrónica"]
+  },
+  {
+    "titulo": "S1000RR",
+    "marca": "BMW",
+    "precio": 105000000,
+    "imagen": "https://images.maxabout.com/bikes/bmw/new-bmw-s1000rr/image-2119698.jpg",
+    "caracteristicas": ["Motor 999cc", "Launch control", "Control dinámico de tracción"]
+  },
+  {
+    "titulo": "CBR1000RR-R",
+    "marca": "HONDA",
+    "precio": 98000000,
+    "imagen": "https://www.honda.co.jp/CBR1000RR-R/img/gallery/01.jpg",
+    "caracteristicas": ["Motor 1000cc", "Modo de potencia", "Frenos Brembo"]
+  },
+  {
+    "titulo": "CBR600R",
+    "marca": "HONDA",
+    "precio": 65000000,
+    "imagen": "https://global.honda/motorcycle-model/cb600r/images/2021/gallery/cb600r-gallery-08.jpg",
+    "caracteristicas": ["Motor 599cc", "ABS", "Suspensión ajustable"]
+  },
+  {
+    "titulo": "Africa Twin",
+    "marca": "HONDA",
+    "precio": 87000000,
+    "imagen": "https://www.honda.es/content/dam/local/es/motorcycles/motorcycles-models/adventure/africa-twin/2023/gallery/overview_01.jpg",
+    "caracteristicas": ["Motor 1084cc", "DCT opcional", "Modo off-road"]
+  },
+  {
+    "titulo": "R1M",
+    "marca": "YAMAHA",
+    "precio": 110000000,
+    "imagen": "https://www.yamahamotorsports.com/content/dam/yamaha-motor-eu/images/motorcycles/r1m.jpg",
+    "caracteristicas": ["Motor 998cc", "Suspensión electrónica", "Telemetría integrada"]
+  }
+]

@@ -1,0 +1,22 @@
+body.light-theme {
+  background: #f4f8ff;
+  color: #222;
+}
+body.dark-theme {
+  background: #181c24;
+  color: #f4f8ff;
+}
+.dark-theme .App, .dark-theme section, .dark-theme article, .dark-theme header, .dark-theme div, .dark-theme input, .dark-theme button {
+  background: #23293a !important;
+  color: #f4f8ff !important;
+  border-color: #444 !important;
+}
+.dark-theme button {
+  background: #0050b3 !important;
+  color: #fff !important;
+}
+.dark-theme input {
+  background: #23293a !important;
+  color: #f4f8ff !important;
+  border: 1px solid #444 !important;
+}
